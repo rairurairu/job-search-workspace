@@ -1,0 +1,13 @@
+# Add employer board slugs from their public career URLs.
+# Each entry takes name, provider (greenhouse, lever, ashby, workable), and slug.
+companies: []
+# companies:
+#   - name: Example Employer
+#     provider: greenhouse
+#     slug: example-board-slug
+
+filters:
+  include_title_terms: []  # Empty accepts all titles.
+  exclude_title_terms: []
+  primary_location_terms: []  # Empty accepts all locations unless secondary terms are set.
+  secondary_location_terms: []

@@ -1,0 +1,28 @@
+# Replace these fictional components with verified details from your own work.
+default_order: [inventory-dashboard]
+role_archetypes:
+  data_analytics:
+    description: Reporting, operational analysis, and data quality
+    profile: business
+    summary_preset: default
+    coursework_preset: analytics
+    skill_preset: default
+    keywords: [data analyst, reporting, dashboard, sql, data quality]
+    projects:
+      - id: inventory-dashboard
+        variant: business
+        max_bullets: 2
+components:
+  inventory-dashboard:
+    title: Inventory Reporting Dashboard
+    dates: Apr 2026
+    stack: Python, SQL
+    variants:
+      technical:
+        - "Built a Python pipeline to validate supplier CSVs and load inventory snapshots into SQLite."
+        - "Wrote SQL views for stockouts and late replenishment across product categories."
+      business:
+        - "Replaced a manual stock report with a dashboard that surfaced stockouts and late replenishment."
+        - "Reconciled supplier exports against inventory records and flagged mismatches before publication."
+# Optional experience entries use title, org, location, dates, and bullets.
+experience: {}

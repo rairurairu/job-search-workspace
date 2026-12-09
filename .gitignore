@@ -1,0 +1,13 @@
+# Local job-search records, identity, and generated outputs
+/profile/
+/applications/
+/opportunities/
+/evidence/
+/portal/
+/web-pack/
+/archive/
+/.sync-config.yaml
+/.env*
+/.venv/
+__pycache__/
+*.py[cod]

@@ -1,0 +1,31 @@
+# Fictional starter data. Update your ignored profile/candidate.yaml.
+name: Alex Example
+location: Example City
+email: alex@example.com
+phone: ""
+website: ""
+github: ""
+linkedin: ""
+product_url: ""
+right_of_abode: ""
+languages:
+  default: English
+availability:
+  cv: ""
+  letter: ""
+  form_notice: ""
+education:
+  institution: Example University
+  location: Example City
+  degree: BSc in Information Systems
+  dates: 2022 -- 2026
+  coursework_sets:
+    analytics: [Applied Statistics, Database Systems]
+summaries:
+  default: "Information systems graduate who builds reporting workflows in Python and SQL."
+skill_rows:
+  analytics:
+    label: Analytics
+    items: Python, SQL, data validation
+skill_presets:
+  default: [analytics]
